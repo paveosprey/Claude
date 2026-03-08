@@ -105,11 +105,41 @@ As this project grows, document the following here:
 
 ---
 
-## Key Files (To Be Updated)
+## Project Setup
+
+### Language & Framework
+
+Vanilla HTML/CSS/JavaScript — no build step, no dependencies, no server required.
+
+### Running the Project
+
+Open `index.html` directly in a browser, or serve it with any static file server:
+
+```bash
+python3 -m http.server 8080
+# then visit http://localhost:8080
+```
+
+### Running Tests
+
+No automated test suite yet. Manual testing: open `index.html` and verify prime output for known inputs (e.g. count=10 should yield `2, 3, 5, 7, 11, 13, 17, 19, 23, 29`).
+
+### Building / Linting
+
+No build step. The app is a single self-contained file.
+
+### Environment Variables
+
+None required — all computation runs client-side in the browser.
+
+---
+
+## Key Files
 
 | Path | Purpose |
 |------|---------|
-| _(none yet)_ | _(project is empty)_ |
+| `index.html` | Entire application — UI, styles, and prime-generation logic |
+| `CLAUDE.md` | This file |
 
 ---
 
